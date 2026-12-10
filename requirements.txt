@@ -1,0 +1,14 @@
+
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+psycopg[binary]
+python-dotenv
+SQLAlchemy
+fastapi
+uvicorn
+python-multipart
+torch
+torchvision
+Pillow
+numpy
